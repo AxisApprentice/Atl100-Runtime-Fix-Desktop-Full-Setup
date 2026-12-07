@@ -4,7 +4,7 @@
 
 **ATL100** is a Windows desktop package for **Windows troubleshooting and repair** on your own PC. Everything you need is included; no trial tier.
 
-![ATL100 full edition preview](./assets/atl100-runtime-fix-desktop-full-setup-banner.png)
+![ATL100 full edition preview](./banner.png)
 
 ## Download
 
